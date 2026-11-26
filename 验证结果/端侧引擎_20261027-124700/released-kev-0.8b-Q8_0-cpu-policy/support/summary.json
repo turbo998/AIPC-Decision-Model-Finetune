@@ -1,6 +1,6 @@
 {
  "url": "http://127.0.0.1:8080/v1/systemone",
- "data": "C:\\Users\\xinyuwei\\OneDrive - Microsoft\\Desktop\\AI-Super-Agent\\S-AIPC决策模型本地微调\\data\\contoso\\final\\policy_test_support.jsonl",
+ "data": "<workspace>\\S-AIPC决策模型本地微调\\data\\contoso\\final\\policy_test_support.jsonl",
  "records": 170,
  "errors": 0,
  "questions": 510,

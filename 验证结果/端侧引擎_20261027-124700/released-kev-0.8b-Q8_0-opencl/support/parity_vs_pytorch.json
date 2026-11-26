@@ -1,6 +1,6 @@
 {
- "torch": "C:\\Users\\xinyuwei\\OneDrive - Microsoft\\Desktop\\AI-Super-Agent\\S-AIPC决策模型本地微调\\验证结果\\端侧引擎_20261027-124700\\pytorch-b0-0.8b\\support\\rows.json",
- "engine": "C:\\Users\\xinyuwei\\OneDrive - Microsoft\\Desktop\\AI-Super-Agent\\S-AIPC决策模型本地微调\\验证结果\\端侧引擎_20261027-124700\\released-kev-0.8b-Q8_0-opencl\\support\\rows.jsonl",
+ "torch": "<workspace>\\S-AIPC决策模型本地微调\\验证结果\\端侧引擎_20261027-124700\\pytorch-b0-0.8b\\support\\rows.json",
+ "engine": "<workspace>\\S-AIPC决策模型本地微调\\验证结果\\端侧引擎_20261027-124700\\released-kev-0.8b-Q8_0-opencl\\support\\rows.jsonl",
  "missing": 0,
  "by_type": {
   "all": {

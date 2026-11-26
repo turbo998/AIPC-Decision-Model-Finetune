@@ -1,6 +1,6 @@
 {
  "torch": "验证结果\\端侧引擎_20261027-124700\\pytorch-ftcf-4b\\support\\rows.json",
- "engine": "C:\\Users\\xinyuwei\\OneDrive - Microsoft\\Desktop\\AI-Super-Agent\\S-AIPC决策模型本地微调\\验证结果\\端侧引擎_20261027-124700\\ftcf-kev-4b-Q8_0-cpu\\support\\rows.jsonl",
+ "engine": "<workspace>\\S-AIPC决策模型本地微调\\验证结果\\端侧引擎_20261027-124700\\ftcf-kev-4b-Q8_0-cpu\\support\\rows.jsonl",
  "missing": 0,
  "by_type": {
   "all": {
